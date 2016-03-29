@@ -10,7 +10,7 @@ Pour faire une modification:
 
 De cette manière, vous pouvez coder, publier le code sur cette branche et tester sur l'iPad.
 
-Pour revenir à la version publiée, remettez l'url de mon repo: https://github.com/flyingeed/editolido/archive/1.0.1.zip (où un champ vide) et positionner MAJ auto ON. Si vous avez vraiment trop bidouillé le code, il faudra peut être effacer le dossier editolido, tuer Editorial et recharger.
+Pour revenir à la version publiée, remettez l'url de mon repo: https://github.com/flyingeek/editolido/archive/1.0.1.zip (où un champ vide) et positionner MAJ auto ON. Si vous avez vraiment trop bidouillé le code, il faudra peut être effacer le dossier editolido, tuer Editorial et recharger.
 
 Vous pouvez connaitre la version installée sur l'iPad via les logs ou simplement par le fichier editolido.local.cfg.json disponible dans le dossier editolido/data.
 
