@@ -1,3 +1,3 @@
 Construction en cours...
 
-
+Il y a quelques informations pour les [Développeurs](https://github.com/flyingeek/editolido/wiki/Développeurs).
