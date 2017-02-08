@@ -14,6 +14,32 @@ Pour revenir à la version publiée, remettez l'url de mon repo: https://github.
 
 Vous pouvez connaitre la version installée sur l'iPad via les logs ou simplement par le fichier editolido.local.cfg.json disponible dans le dossier editolido/data.
 
+Coding Rulez:
+-------------
+
+- apply PEP8
+- use UTF-8
+- Use spaces for identation
+
+
+Outils de développement:
+------------------------
+
+- sur iPad, je recommande le couple [Working Copy](https://workingcopyapp.com) / [Textastic](https://www.textasticapp.com), faire attention à imposer des espaces comme séparateur et pas des tabs.
+- sur PC/Mac, je recommande [PyCharm](https://www.jetbrains.com/pycharm/).
+
+Tests:
+------
+editolido utilise pytest.
+Le repo est testé par TravisCI à chaque commit.
+
+En se plaçant dans le dossier tests/
+
+    pytest
+
+Ou pour lancer les tests sans connexion internet:
+
+    pytest --offline
 
 Développement sur la branche officielle:
 ----------------------------------------
