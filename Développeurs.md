@@ -1,6 +1,6 @@
 Il n'est pas possible de modifier les scripts depuis Editorial. Il reste néanmoins possible de personnaliser editolido.
 
-Pour que vos modifications puissent être intégrées à editolido, par Pull requests, la commande bumpversion ne doit jamais être utilisée, la modification des versions est privée.
+Pour que vos modifications puissent être intégrées à editolido par Pull requests, la commande bumpversion ne doit jamais être utilisée, la modification des versions est privée.
 
 Pour faire une modification:
 
