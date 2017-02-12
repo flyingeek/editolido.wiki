@@ -48,4 +48,4 @@ Développement sur la branche officielle:
 - mettre à jour le README
 - effectuer un bumpversion minor ou bumpversion patch
 - appliquer sur le commit du bump un tag correspondant au numéro de version
-- si nécessaire mettre à jour le markdown de la doc (branche gh-pages)
+- si nécessaire mettre à jour le markdown de la doc (branche gh-pages), les liens vers les workflows sont dans /workflows
