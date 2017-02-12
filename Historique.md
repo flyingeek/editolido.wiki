@@ -1,3 +1,11 @@
+[Lido2Mapsme+ pour Workflow]: https://flyingeek.github.io/editolido/workflows/lido2mapsme-workflow.html
+[Lido2Mapsme+ pour Editorial]: https://flyingeek.github.io/editolido/workflows/lido2mapsme-editorial.html
+[Lido2Gramet+ pour Workflow]: https://flyingeek.github.io/editolido/workflows/lido2gramet-workflow.html
+[Lido2Gramet+ pour Editorial]: https://flyingeek.github.io/editolido/workflows/lido2gramet-editorial.html
+[Revoir Gramet pour Workflow]: https://flyingeek.github.io/editolido/workflows/revoir_gramet-workflow.html
+[Lido2AvenzaMaps+ pour Workflow]: https://flyingeek.github.io/editolido/workflows/lido2avenzamaps-workflow.html
+[Lido2AvenzaMaps+ pour Editorial]: https://flyingeek.github.io/editolido/workflows/lido2avenzamaps-editorial.html
+
 L'historique le plus récent est visible sur le [README](https://github.com/flyingeek/editolido).
 
 Voici l'historique antérieur:
@@ -7,7 +15,7 @@ Voici l'historique antérieur:
   - fix pour FAOR (JNB) non reconnu par Ogimet et utilisation de FAGM à la place
 
 ##v1.1.0
-  - **Mise à jour requise des workflows** [Lido2Mapsme+ pour Editorial](http://www.editorial-workflows.com/workflow/5800601703153664/o7BioyJJW8o) et [Lido2Gramet+ pour Editorial](http://www.editorial-workflows.com/workflow/5833750260744192/T_q3eg1pbg8), pensez à noter vos paramétrages si besoin.
+  - **Mise à jour requise des workflows** [Lido2Mapsme+ pour Editorial][] et [Lido2Gramet+ pour Editorial][], pensez à noter vos paramétrages si besoin.
   - Lido2Mapsme+ se recentre sur la cartograhie en mode déconnecté, donc plus de route Ogimet.
   - Lido2Gramet+ nécessitant déjà d'être connecté pour récupérer le Gramet, il récupère aussi les NOOA SIGMETs (paramétrable).
   - En sortie Lido2Gramet+ génère un KML, il est donc proposé par Workflow d'ouvrir ce dernier dans Mapsme, mais il est toujours possible de juste afficher l'image du Gramet en désactivant les SIGMETs et Ogimet.
@@ -27,7 +35,7 @@ Voici l'historique antérieur:
 
 ##v1.0.3
  - Compatibilité avec le workflow Lido2Gramet+ (voir ci-dessus).
- - Il est conseillé de mettre à jour [Lido2Mapsme+ pour Workflow](https://workflow.is/workflows/7c3c1b94382f4f5a9d67b13fbebe0e53) car il est mieux programmé.
+ - Il est conseillé de mettre à jour [Lido2Mapsme+ pour Workflow][] car il est mieux programmé.
 
 ##v1.0.2
  - Première mise à jour automatique, je touche du bois :-)
@@ -42,4 +50,3 @@ Voici l'historique antérieur:
  - mise à jour automatique du module (ON par défaut)
  - affichage possible de la route du dégagement (off par défaut)
  - Les bugs connus sur les derniers OFP sont corrigés
-
