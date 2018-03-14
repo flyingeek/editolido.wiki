@@ -50,6 +50,46 @@ Voici l'historique antérieur:
 
   - fix pour les aéroports non reconnus par Ogimet. On utilise le point connu le plus proche. FAOR => FAJS, VOBL => 43296 etc...
 
+## v1.1.10
+
+ - modification du template pour Avenza Maps (lignes plus fines)
+
+## v1.1.8
+
+ - les tests sont effectués pour python 2.7 et python 3.5. editolido devrait donc être compatible avec python 3.5.
+ - pour Lido2Gramet+ Editorial retourne par défaut l'url de l'image du Gramet ou l'url Ogimet en backup.
+ - refactoring ofp.wpt_coordinates et ofp.wpt_coordinates_alternate
+
+## v1.1.7
+
+ - fix pour l'app Workflow 1.7, il faut réinstaller [Lido2Mapsme+ pour Workflow][], [Lido2Gramet+ pour Workflow][] et [Lido2AvenzaMaps+ pour Workflow][]
+
+## v1.1.6
+
+ - fix pour Avenza Maps: Toutes les lignes dans le KML sont des segments
+ - [Lido2AvenzaMaps+ pour Workflow][] mis à jour pour donner un nom de fichier dynamique. **Mise à jour recommandée**.
+
+## v1.1.5
+
+ - fix pour Avenza Maps
+
+## v1.1.4
+
+ - C'est à présent editolido qui se charge de trouver l'image du Gramet.
+ - Récupération du taxitime dans l'OFP
+ - Le terrain de dégagement et les terrains ETOPS sont ajoutés à la route Lido
+ - **Mise à jour requise des workflows pour l'app Workflow** [Lido2Mapsme+ pour Workflow][] et [Lido2Gramet+ pour Workflow][]
+ - Comme le taxitime de l'OFP est pris en compte automatiquement. Le descriptif du taxitime du workflow Editorial est mis à jour en ce sens, ceci entraine une **Mise à jour optionnelle** [Lido2Gramet+ pour Editorial][], pensez à noter vos paramétrages si besoin.
+
+## v1.1.3 pour Editorial 1.3
+
+ - **Mise à jour requise des workflows** [Lido2Mapsme+ pour Editorial][] et [Lido2Gramet+ pour Editorial][], pensez à noter vos paramétrages si besoin.
+   
+
+## v1.1.3
+
+  - fix pour les aéroports non reconnus par Ogimet. On utilise le point connu le plus proche. FAOR => FAJS, VOBL => 43296 etc...
+
 ##v1.1.2
   - nom des points des tracks ajoutés
   - fix pour FAOR (JNB) non reconnu par Ogimet et utilisation de FAGM à la place
