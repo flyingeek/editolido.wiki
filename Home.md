@@ -10,10 +10,10 @@ Sur Google Earth:
 ![Google Earth/Route OFP + Tracks](https://flyingeek.github.io/editolido/wiki_img/google_earth_screenshot.jpg)
 
 Un GRAMET obtenu à partir du site Ogimet:
-![GRAMET Ogimet](https://flyingeek.github.io/editolido/wiki_img/gramet.jpg)
+![GRAMET Ogimet](https://flyingeek.github.io/editolido/wiki_img/gramet.jpg?)
 
 Personnalisation:
-![Options Editorial](https://flyingeek.github.io/editolido/wiki_img/editorial_workflow_options.jpg)
+![Options Editorial](https://flyingeek.github.io/editolido/wiki_img/editorial_workflow_options.jpg?)
 
 Pour en savoir plus:
 
