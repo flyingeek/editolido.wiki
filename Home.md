@@ -9,7 +9,7 @@ Sur Avenza Maps:
 Sur Google Earth:
 ![Google Earth/Route OFP + Tracks](https://flyingeek.github.io/editolido/wiki_img/google_earth_screenshot.jpg)
 
-Un GRAMET:
+Un GRAMET obtenu à partir du site Ogimet:
 ![GRAMET Ogimet](https://flyingeek.github.io/editolido/wiki_img/gramet.jpg)
 
 Personnalisation:
