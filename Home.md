@@ -12,8 +12,9 @@ Sur Google Earth:
 Un GRAMET obtenu à partir du site Ogimet:
 ![GRAMET Ogimet](https://flyingeek.github.io/editolido/wiki_img/gramet.jpg?)
 
-Personnalisation:
-![Options Editorial](https://flyingeek.github.io/editolido/wiki_img/editorial_workflow_options.jpg?)
+Personnalisation dans Editorial:
+
+<img src='https://d.pr/i/44qsnA+' style="max-height:416px;max-width:583px">
 
 Pour en savoir plus:
 
